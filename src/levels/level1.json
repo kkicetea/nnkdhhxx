@@ -1,0 +1,22 @@
+{
+  "name": "热身",
+  "n": 8,
+  "capacity": 3,
+  "lanes": [
+    { "color": "R", "vehicleCount": 5 },
+    { "color": "Y", "vehicleCount": 4 },
+    { "color": "B", "vehicleCount": 3 },
+    { "color": "G", "vehicleCount": 1 },
+    { "color": "P", "vehicleCount": 2 }
+  ],
+  "grid": [
+    "...RR...",
+    "..RYYR..",
+    ".RYBBYR.",
+    "RYBPPBYR",
+    "RYBPPBYR",
+    ".RYBBYR.",
+    "..RYYR..",
+    "...GG..."
+  ]
+}

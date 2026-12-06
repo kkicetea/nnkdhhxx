@@ -1,0 +1,26 @@
+{
+  "name": "像素洋葱",
+  "n": 12,
+  "capacity": 4,
+  "lanes": [
+    { "color": "R", "vehicleCount": 11 },
+    { "color": "Y", "vehicleCount": 8 },
+    { "color": "B", "vehicleCount": 7 },
+    { "color": "G", "vehicleCount": 5 },
+    { "color": "P", "vehicleCount": 4 }
+  ],
+  "grid": [
+    "RRRRR.RRRRRR",
+    "RYY.YYYY.YYR",
+    "RYBBBBBBBB.R",
+    "R.BGGGGGGBYR",
+    "RYBGPPPPGBYR",
+    "RYBGPPPPGBYR",
+    "RYBGPPPPGBYR",
+    "RYBGPPPPGBYR",
+    "RYBGGGGGGBYR",
+    "RYBBBBBBBBYR",
+    "RYYYYY.YYYYR",
+    "RRRRRRRRRRRR"
+  ]
+}

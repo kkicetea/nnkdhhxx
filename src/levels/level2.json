@@ -1,0 +1,24 @@
+{
+  "name": "同心环",
+  "n": 10,
+  "capacity": 3,
+  "lanes": [
+    { "color": "R", "vehicleCount": 8 },
+    { "color": "Y", "vehicleCount": 8 },
+    { "color": "B", "vehicleCount": 7 },
+    { "color": "G", "vehicleCount": 9 },
+    { "color": "P", "vehicleCount": 6 }
+  ],
+  "grid": [
+    "..RRR.....",
+    ".RRYYRR...",
+    "RRYYBYYRR.",
+    "RYYBBBYYR.",
+    "YYBGGGBYY.",
+    "YBGGGGGBY.",
+    "BBGGPGGGB.",
+    "BGGPPPGBB.",
+    "GGPPPPPGG.",
+    "GPPPPPPPG."
+  ]
+}

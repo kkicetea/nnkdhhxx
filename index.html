@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#070b14" />
+    <meta
+      name="description"
+      content="颜色小人上车 — 点击底部的同色车辆，把棋盘上能走到出口的同色小人接上车。"
+    />
+    <title>颜色小人上车</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Crect width='12' height='12' rx='2' fill='%23070b14'/%3E%3Crect x='1' y='3' width='10' height='6' rx='1' fill='%23ffd166'/%3E%3Crect x='2' y='4' width='3' height='3' fill='%23070b14'/%3E%3Crect x='6' y='4' width='3' height='3' fill='%23070b14'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true">
+            <rect x="0.5" y="2" width="11" height="7" rx="1" fill="#ffd166" />
+            <rect x="1.8" y="3" width="3" height="3" fill="#0b1020" />
+            <rect x="5.6" y="3" width="3" height="3" fill="#0b1020" />
+            <rect x="1.8" y="9" width="2.4" height="2.2" rx="0.6" fill="#c79a2e" />
+            <rect x="7.8" y="9" width="2.4" height="2.2" rx="0.6" fill="#c79a2e" />
+          </svg>
+          <div class="brand-text">
+            <span class="brand-title">颜色小人上车</span>
+            <span class="brand-sub">点车接人 · 清空棋盘</span>
+          </div>
+        </div>
+        <nav class="level-tabs" id="level-tabs" aria-label="选择关卡"></nav>
+      </header>
+
+      <section class="stats" aria-live="polite">
+        <div class="stat">
+          <span class="stat-label">剩余小人</span>
+          <strong class="stat-value" id="stat-people">0</strong>
+        </div>
+        <div class="stat">
+          <span class="stat-label">步数</span>
+          <strong class="stat-value" id="stat-moves">0</strong>
+        </div>
+        <div class="stat">
+          <span class="stat-label">本关</span>
+          <strong class="stat-value" id="stat-level">1</strong>
+        </div>
+      </section>
+
+      <p class="notice" id="toast" role="status" aria-live="polite"></p>
+
+      <main class="stage" id="stage">
+        <canvas id="scene" aria-label="游戏棋盘"></canvas>
+      </main>
+
+      <footer class="controls">
+        <button class="btn" id="btn-restart" type="button">重开本关</button>
+        <button class="btn btn-accent" id="btn-hint" type="button">提示</button>
+      </footer>
+    </div>
+
+    <div class="overlay" id="overlay" hidden>
+      <div class="overlay-card" role="dialog" aria-modal="true" aria-labelledby="overlay-title">
+        <p class="overlay-kicker" id="overlay-kicker">LEVEL CLEAR</p>
+        <h1 class="overlay-title" id="overlay-title">通关！</h1>
+        <p class="overlay-sub" id="overlay-sub"></p>
+        <div class="overlay-actions">
+          <button class="btn" id="btn-again" type="button">再玩一次</button>
+          <button class="btn btn-accent" id="btn-next" type="button">下一关</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
